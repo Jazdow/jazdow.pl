@@ -68,7 +68,9 @@ Opiekunki i Opiekunowie Czytelni: Hania, Klaudia, Karola, Magda, Mikołaj, Nemo,
 
 ## Plakaty zbiorcze
 
-[![Listopad 2026](/plakaty/2026_11.png "Listopad 2026")](https://jazdow.pl/plakaty/2026_11.png)
+[![Grudzień 2026](/plakaty/2026_12.png "Grudzień 2026")](https://jazdow.pl/plakaty/2026_12.png)
+
+[![Listopad 2026](/plakaty/2026_11-small.png "Listopad 2026")](https://jazdow.pl/plakaty/2026_11.png)
 
 [![Październik 2026](/plakaty/2026_10-small.jpg "Październik 2026")](https://jazdow.pl/plakaty/2026_10.png)
 
