@@ -44,7 +44,7 @@ To nie jest zwykły spacer turystyczny. Podczas spotkania nie tylko przybliżymy
 
 ## Czytelnia Klimatyczna
 
-W każdy wtorek w godz. 18:00-21:00 otwieramy dla Was Czytelnie Klimatyczną - przytulną przestrzeń w domku fińskim Sołectwo przy ul. Jazdów 10/5 oferująca możliwość wypożyczenia literatury i eksplorowania jej, a także pracy w skupieniu oraz odpoczynku w unikatowej przestrzeni. Jest to miejsce otwarte dla wszystkich, którzy cenią kameralną atmosferę i chcą spędzić czas w otoczeniu zieleni Jazdowa, korzystając z gościnności i ciepła drewnianego wnętrza.
+W każdy wtorek w godzinach 18:00-21:00 otwieramy dla Was Czytelnię Klimatyczną - przytulną przestrzeń w domku fińskim Sołectwo przy ul. Jazdów 10/5 oferującą możliwość wypożyczenia literatury i eksplorowania jej, a także pracy w skupieniu oraz odpoczynku w unikatowej przestrzeni. Jest to miejsce otwarte dla wszystkich, którzy cenią kameralną atmosferę i chcą spędzić czas w otoczeniu zieleni Jazdowa, korzystając z gościnności i ciepła drewnianego wnętrza.
 
 ![ciepło drewnianego wnętrza](/images/dsc_0862-large.jpeg "ciepło drewnianego wnętrza")
 
